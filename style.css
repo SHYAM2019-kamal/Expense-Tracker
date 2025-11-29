@@ -7,7 +7,7 @@
 }
 
 body {
-  background: linear-gradient(135deg, #d2d1e7, #6aa0f8);
+  background: linear-gradient(135deg, #d2d1e7, #f86ade);
   min-height: 100vh;
   display: flex;
   justify-content: center;
@@ -18,15 +18,18 @@ body {
 /* Glass Container */
 .container {
   width: 100%;
-  max-width: 450px;
-  background: rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(12px);
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.622);
+  backdrop-filter: blur(15px);
   padding: 25px;
   border-radius: 20px;
-  box-shadow: 0px 8px 25px rgba(0,0,0,0.2);
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.9);
   color: rgb(8, 8, 8);
   animation: fadeIn 0.6s ease;
+  border: 1px solid rgb(225, 172, 13);
+
 }
+
 
 @keyframes fadeIn {
   from {opacity: 0; transform: translateY(10px);}
@@ -38,12 +41,13 @@ h2 {
   margin-bottom: 20px;
   font-size: 26px;
   font-weight: 600;
+  color:rgb(246, 135, 9);
 }
 
 /* Summary Cards */
 .summary {
   display: flex;
-  gap: 10px;
+  gap: 20px;
   margin-bottom: 20px;
 }
 
@@ -51,21 +55,23 @@ h2 {
   flex: 1;
   background: rgba(255,255,255,0.2);
   padding: 15px;
-  border-radius: 15px;
+  border-radius: 20px;
   text-align: center;
   backdrop-filter: blur(10px);
+  
 }
 
 .income-card {
-  border-left: 5px solid #22c55e;
+  border-left: 5px solid #22c528;
 }
 .expense-card {
-  border-left: 5px solid #ef4444;
+  border-left: 5px solid #ba1111;
 }
 
 .card h3 {
   margin-top: 8px;
   font-size: 20px;
+  color:rgb(19, 17, 25);
 }
 
 /* Form */
