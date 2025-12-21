@@ -109,3 +109,20 @@ function updateLocalStorage() {
 // Initial load
 renderTransactions();
 updateSummary();
+resetBtn.addEventListener("click", () => {
+  if (!confirm("Are you sure you want to reset all data?")) return;
+
+  // Clear data
+  transactions = [];
+  monthlyIncome = 0;
+
+  // Clear localStorage
+  localStorage.removeItem("transactions");
+  localStorage.removeItem("monthlyIncome");
+
+  // Reset UI
+  renderTransactions();
+  updateSummary();
+
+  alert("All data has been reset!");
+});
